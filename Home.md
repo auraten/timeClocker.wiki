@@ -7,20 +7,20 @@ Time Clocker is a tool I created that clocks your time for you quickly. It's wri
 
 ## Installation
 
-To install Time Clocker, download and run the .exe attached to this page. Please do not change the default installation location. Once installation is finished, you will find a shortcut to run Time Clocker in your start menu. Running the program will bring up instructions on use.
+To install Time Clocker, download and run the .exe attached to this page. Please do not change the default installation location. Once installation is finished, you will find a shortcut to run Time Clocker in your start menu.
 
 ## Features
 
-Clocks you in from 9AM to 5PM on each Mon-Fri set in the current pay period.
-Knows whether to clock 2 or 3 weeks depending on the length of the pay period.
-Automatically skips holidays and days where you've already clocked or submitted PTO/Leave.
+* Lets you auto-clock an entire pay-period of times.
+* Knows whether to clock 2 or 3 weeks depending on the length of the pay period.
+* Automatically skips holidays and days where you've already clocked or submitted PTO/Leave.
 
 ## Usage
 
-Open Time Clocker via the start menu.
-Do not interface with the chrome window that opens.
-Enter your credentials into the CMD window as prompted.
-Watch as you get clocked in faster than you can say "supercalifragilisticexpialidocious."
+1. Open Time Clocker via the start menu.
+1. Enter your credentials and desired clock times into the browser and press submit.
+1. Enter your security question answer.
+1. Watch as you get clocked in faster than you can say "supercalifragilisticexpialidocious."
 
 ## Notes 
 
