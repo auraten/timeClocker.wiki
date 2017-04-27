@@ -34,4 +34,4 @@ To remove Time Clocker from your computer, use the standard Windows Add/Remove t
 
 ## Questions, Issues, Feedback?
 
-Contact me at auraten@gmail.com.
+Contact me at alaurent@accruent.com.
