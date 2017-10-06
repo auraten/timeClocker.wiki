@@ -32,7 +32,7 @@ To install Time Clocker, download and run the .exe attached to this page. Please
 * If you have not yet filled out your security questions, UltiPro will ask you to do so.
 * If you want to make TimeClocker even better, you can edit the form.html file to contain your info, so you don't have to fill it out each time. Filepath: C:\Program Files\Time Clocker\form.html
 
-Ex:
+Example:
 ![Adding Credentials to the Form](https://i.imgur.com/Fz2Z7VX.png)
 
 ## Uninstallation
