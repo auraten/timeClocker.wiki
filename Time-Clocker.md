@@ -24,8 +24,7 @@ To install Time Clocker, download and run the .exe attached to this page. Please
 1. Open Time Clocker via the start menu.
 1. Enter your credentials and desired clock days and times into the browser and press submit.
 1. Errors will appear in the CMD window.
-1. Enter your security question answer and click submit.
-1. Time Clocker will then clock your selected times for each week in the current pay period.
+1. Time Clocker will then clock your selected times for each week in the current pay period, skipping already clocked days.
 
 ## Notes 
 
