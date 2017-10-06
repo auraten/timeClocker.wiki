@@ -33,7 +33,7 @@ To install Time Clocker, download and run the .exe attached to this page. Please
 * If you want to make TimeClocker even better, you can edit the form.html file to contain your info, so you don't have to fill it out each time. Filepath: C:\Program Files\Time Clocker\form.html
 
 Ex:
-![Adding Credentials to the Form](https://imgur.com/Fz2Z7VX)
+![Adding Credentials to the Form](https://i.imgur.com/Fz2Z7VX.png)
 
 ## Uninstallation
 
