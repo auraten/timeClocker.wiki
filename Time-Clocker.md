@@ -1,5 +1,9 @@
 Time Clocker is a tool I created that clocks your time for you quickly. It's written in Python and uses Selenium to interact with a Google Chrome window.
 
+### IMPORTANT NOTE
+
+You must use your UltiPro direct login password. This does not work with SSO.
+
 ## Requirements
 
 * Microsoft Windows
@@ -25,8 +29,9 @@ To install Time Clocker, download and run the .exe attached to this page. Please
 
 ## Notes 
 
-* After using timeclocker, you may receive an email from exponent about logging in from an unrecognized device.
-* If you get your security question wrong 3 times in a row, you will be locked out of ExponentHR.
+* You must use your UltiPro direct login password. This does not work with SSO.
+* If you have not yet filled out your security questions, UltiPro will ask you to do so.
+* If you want to make TimeClocker even better, you can edit the form.html file to contain your info, so you don't have to fill it out each time. Filepath: C:\Program Files\Time Clocker\form.html
 
 ## Uninstallation
 
