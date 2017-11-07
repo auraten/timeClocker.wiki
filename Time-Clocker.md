@@ -1,8 +1,9 @@
 Time Clocker is a tool I created that clocks your time for you quickly. It's written in Python and uses Selenium to interact with a Google Chrome window.
 
-### IMPORTANT NOTE
+### IMPORTANT NOTES
 
-You must use your UltiPro direct login password. This does not work with SSO.
+* You MUST clock your time accurately! Using TimeClocker is NOT an excuse for fraud!
+* You must use your UltiPro direct login password. This does not work with SSO.
 
 ## Requirements
 
@@ -22,7 +23,7 @@ To install Time Clocker, download and run the .exe attached to this page. Please
 ## Usage
 
 1. Open Time Clocker via the start menu.
-1. Enter your credentials and desired clock days and times into the browser and press submit.
+1. Enter your UltiPro direct login credentials and desired clock days and times into the browser and press submit.
 1. Errors will appear in the CMD window.
 1. Time Clocker will then clock your selected times for each week in the current pay period, skipping already clocked days.
 
